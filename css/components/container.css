@@ -1,0 +1,16 @@
+.container{
+	width: 650px;
+	margin: 0 auto;
+}
+
+@media (max-width:750px) {
+	.container {
+		width: 650px;
+	}
+}
+
+@media (max-width:500px) {
+	.container {
+		width: 400px;
+	}
+}
